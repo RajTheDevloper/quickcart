@@ -4,7 +4,9 @@ package com.quickcart.quickcart.catalog;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.context.ApplicationContext;
 import org.springframework.stereotype.Component;
+import org.springframework.core.annotation.Order;
 
+@Order(1)
 @Component
 public class CatalogSeeder implements CommandLineRunner {
 	
